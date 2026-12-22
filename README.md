@@ -52,7 +52,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Eval & Observability](#eval--observability) (95)
 - [Agent Tooling](#agent-tooling) (109)
 - [AI Agent Security](#ai-agent-security) (86)
-- [Agent Tooling](#agent-tooling) (110)
+- [Agent Tooling](#agent-tooling) (111)
 - [AI Agent Security](#ai-agent-security) (85)
 
 <br>
@@ -325,12 +325,13 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (110)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (111)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/pdf/2610.30949)** - Trains an open-source sparse model (320B total parameters, 15B active) for command-line coding agents in three stages: pre-training with a higher share of coding data, mid-training with longer contexts, and post-training combining supervised fine-tuning, reinforcement learning, and distillation across multiple agent setups. It also merges checkpoints from different stages and experts to reduce conflicting parameter updates. | <a href="https://arxiv.org/abs/2610.30949"><img src="https://img.shields.io/badge/arXiv-2610.30949-b31b1b.svg" alt="arXiv" /></a> |
 | **[AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/pdf/2609.35530)** - Has a coding agent keep rewriting the harness code around a frozen image generator, covering how it reads reference images, drafts, checks results, and picks the final image. The best harness raises FLUX.2 [klein] 4B from 5.72 to 7.37 out of 10 on held-out four-reference tasks from the MultiBanana benchmark, and also helps other generators without being tuned again. | <a href="https://arxiv.org/abs/2609.35530"><img src="https://img.shields.io/badge/arXiv-2609.35530-b31b1b.svg" alt="arXiv" /></a> |
 | **[AION: Next-Generation Tasks and Practical Harness for Time Series](https://arxiv.org/pdf/2605.25045)** - Builds a harness for AI agents doing time-series research from agents, skills, rules, memory, evaluation, and protocols. In a Kaggle Store Sales case study, it produced more detailed process traces, artifacts, and review steps than the same base agent running in direct build mode. | <a href="https://arxiv.org/abs/2605.25045"><img src="https://img.shields.io/badge/arXiv-2605.25045-b31b1b.svg" alt="arXiv" /></a> |
 | **[Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving](https://arxiv.org/pdf/2610.06597)** - HEAR lets an agent harness tell the inference engine which requests depend on each other. The engine reports prefix cache matches and queue load so the harness can prioritize ready requests that reuse cached prompts. | <a href="https://arxiv.org/abs/2610.06597"><img src="https://img.shields.io/badge/arXiv-2610.06597-b31b1b.svg" alt="arXiv" /></a> |
